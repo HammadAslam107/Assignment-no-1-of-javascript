@@ -1,0 +1,71 @@
+body{
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+main{
+    flex: 1 0 auto;
+
+}
+
+
+#btn-top{
+    border: 2px solid black;
+    margin-top: 10px;
+    height: 100px;
+}
+
+#btn-alert{
+    margin-top: 5px
+}
+#btn-variable{
+    margin-top: 5px
+}
+#btn-camalcase{
+    margin-top: 5px
+}
+#btn-sumtwonumber{
+    margin-top: 5px
+}
+#btn-subtracttwonumber{
+    margin-top: 5px
+}
+#btn-multipletwonumber{
+    margin-top: 5px
+}
+#btn-dividetwonumber{
+    margin-top: 5px
+}
+#btn-calculatesumnumber{
+    margin-top: 5px
+}
+
+#btn-number{
+    margin-top: 5px
+}
+#btn-output{
+     border: 2px solid black;
+    margin-top: 10px;
+    height: 100px;
+}
+
+#btn-result{
+     border: 2px solid black;
+    margin-top: 10px;
+    height: 100px;
+    box-sizing: border-box;
+
+}
+.container {
+  height: auto;
+  overflow: auto;
+}
+
+/* #btn-output,
+#btn-result {
+  height: auto;
+  overflow: auto;
+} */
+
+
